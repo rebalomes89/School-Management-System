@@ -1,2 +1,9 @@
+# Both functions validate the Administrator access token inside the function.
+# Therefore Supabase Gateway JWT verification is disabled for these endpoints.
+# Keep the in-function auth.getUser(token) + app_metadata.role checks enabled.
+
 [functions.ict-sync-accounts]
+verify_jwt = false
+
+[functions.ict-admin-reset-password]
 verify_jwt = false
